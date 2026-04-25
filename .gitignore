@@ -1,0 +1,8 @@
+# Ignores all files with the following file xtensions:
+* .png
+* .txt
+* .doc
+* .docx
+* .jpg
+
+# Ignoring the whole folder and all its contents
